@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="View hospital services and doctors, and request a patient appointment.">
+  <title>Riverside Hospital | Patient Appointments</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><strong>Riverside Hospital</strong></p>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a> |
+      <a href="#doctors">Doctors</a> |
+      <a href="#appointment">Appointments</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section aria-labelledby="page-title">
+      <h1 id="page-title">Patient appointments</h1>
+      <p>Find hospital services and request an appointment with one of our doctors.</p>
+      <p>For medical emergencies, call your local emergency number or go to the nearest emergency department.</p>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Hospital services</h2>
+      <ul>
+        <li>Family medicine</li>
+        <li>Cardiology</li>
+        <li>Paediatrics</li>
+        <li>Orthopaedics</li>
+      </ul>
+    </section>
+
+    <section id="doctors" aria-labelledby="doctors-title">
+      <h2 id="doctors-title">Our doctors</h2>
+      <article>
+        <h3>Dr. Asha Patel</h3>
+        <p>Family medicine</p>
+      </article>
+      <article>
+        <h3>Dr. Daniel Chen</h3>
+        <p>Cardiology</p>
+      </article>
+      <article>
+        <h3>Dr. Maria Gomez</h3>
+        <p>Paediatrics</p>
+      </article>
+    </section>
+
+    <section id="appointment" aria-labelledby="appointment-title">
+      <h2 id="appointment-title">Request an appointment</h2>
+      <p>Fields marked <span aria-hidden="true">*</span> are required.</p>
+      <form id="appointment-form">
+        <p>
+          <label for="patient-name">Full name <span aria-hidden="true">*</span></label><br>
+          <input id="patient-name" name="patientName" type="text" autocomplete="name" required>
+        </p>
+        <p>
+          <label for="patient-email">Email address <span aria-hidden="true">*</span></label><br>
+          <input id="patient-email" name="email" type="email" autocomplete="email" required>
+        </p>
+        <p>
+          <label for="patient-phone">Phone number <span aria-hidden="true">*</span></label><br>
+          <input id="patient-phone" name="phone" type="tel" autocomplete="tel" required>
+        </p>
+        <p>
+          <label for="service">Service <span aria-hidden="true">*</span></label><br>
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option>Family medicine</option>
+            <option>Cardiology</option>
+            <option>Paediatrics</option>
+            <option>Orthopaedics</option>
+          </select>
+        </p>
+        <p>
+          <label for="doctor">Preferred doctor</label><br>
+          <select id="doctor" name="doctor">
+            <option value="">No preference</option>
+            <option>Dr. Asha Patel</option>
+            <option>Dr. Daniel Chen</option>
+            <option>Dr. Maria Gomez</option>
+          </select>
+        </p>
+        <p>
+          <label for="appointment-date">Preferred date <span aria-hidden="true">*</span></label><br>
+          <input id="appointment-date" name="appointmentDate" type="date" required>
+        </p>
+        <p>
+          <label for="reason">Reason for appointment</label><br>
+          <textarea id="reason" name="reason" rows="4" maxlength="500"></textarea>
+        </p>
+        <p>
+          <button type="submit">Request appointment</button>
+        </p>
+        <p id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <aside aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact us</h2>
+      <p>Appointments desk: <a href="tel:+15550102020">(555) 010-2020</a></p>
+      <p>Monday–Friday, 8:00 am–5:00 pm</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Riverside Hospital</p>
+  </footer>
+</body>
+</html>

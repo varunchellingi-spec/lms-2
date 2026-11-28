@@ -1,0 +1,32 @@
+/* Plain browser-default layout with simple color accents. */
+body {
+  color: #202b38;
+  background-color: #ffffff;
+}
+
+header {
+  background-color: #e8f1f8;
+}
+
+h1,
+h2 {
+  color: #174a70;
+}
+
+button {
+  color: #ffffff;
+  background-color: #176b87;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #bb3d23;
+  outline-offset: 2px;
+}
+
+#form-message {
+  color: #145b36;
+}
